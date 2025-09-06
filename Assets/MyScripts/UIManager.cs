@@ -22,6 +22,8 @@ public class UIManager : MonoBehaviour
     {
         Instance = this;
 
+        NPCWorker.workerAlive = 0;
+
         losePanels.gameObject.SetActive(false);
         winPanel.gameObject.SetActive(false);
     }
@@ -69,7 +71,7 @@ public class UIManager : MonoBehaviour
     
     public void Reload()
     {
-        SceneManager.LoadScene(nameof(SceneManager.GetActiveScene));
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     public void winPannel()

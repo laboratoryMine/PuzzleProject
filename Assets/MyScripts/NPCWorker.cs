@@ -31,6 +31,7 @@ public class NPCWorker : MonoBehaviour
     private void Awake()
     {
         anim =GetComponent<Animator>();
+   
     }
     private void Start()
     {
